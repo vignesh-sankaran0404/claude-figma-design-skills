@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get Comp Analysis [get-comp-analysis]"
+  short_description: "Fetch competitor screenshots for a feature and place them on the Figma canvas."
+  default_prompt: "Use $get-comp-analysis to search for competitor screenshots of this feature and organize them on the current Figma canvas with labels and annotations."

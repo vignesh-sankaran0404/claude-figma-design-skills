@@ -1,0 +1,4 @@
+interface:
+  display_name: "Summarize Comp Analysis [summarize-comp-analysis]"
+  short_description: "Read a Figma canvas of comp research and write a structured summary onto the canvas."
+  default_prompt: "Use $summarize-comp-analysis to read all the competitive analysis content on this canvas and write a structured summary section with patterns, differentiators, opportunities, and key takeaways."
